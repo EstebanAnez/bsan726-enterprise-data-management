@@ -13,7 +13,7 @@ Code and writing from **BSAN 726, Enterprise Data Management** (University of Ka
 | 3 | [Schema on Read: Why Spark Thought Huawei Outsold Walmart](blog/03-schema-on-read-why-spark-thought-huawei-outsold-walmart.md) | Hadoop and Spark concepts; exploring 155,465 FAA wildlife strike reports; a text sort bug fixed with a cast |
 | 4 | [One Pattern Instead of Four Joins](blog/04-one-pattern-instead-of-four-joins.md) | Neo4j property graph of 54,928 trade flows; Cypher versus SQL; a misspelled property that returned 0 instead of an error |
 
-Published versions: **Medium:** `ADD MEDIUM LINK` · **Portfolio:** [estebananez.github.io](https://estebananez.github.io/Esteban-Anez---Portfolio-Website/writing.html)
+Published versions: **Medium:** [Part 1](https://medium.com/@estebana.velarde/the-query-ran-the-answer-was-wrong-d2d0d0e157dc) · [Part 2](https://medium.com/@estebana.velarde/from-transactions-to-a-star-schema-771f4e87a8cd) · [Part 3](https://medium.com/@estebana.velarde/schema-on-read-why-spark-thought-huawei-outsold-walmart-b5d0588e32c0) · [Part 4](https://medium.com/@estebana.velarde/one-pattern-instead-of-four-joins-a5a2e712204b) · **Portfolio:** [estebananez.github.io](https://estebananez.github.io/Esteban-Anez---Portfolio-Website/writing.html)
 
 ## What is in this repository
 
